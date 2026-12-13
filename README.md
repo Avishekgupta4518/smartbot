@@ -204,7 +204,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/Avishekgupta4518/smartbot.git
 ```
 
 ```bash
@@ -248,7 +248,7 @@ BROWSERBASE_PROJECT_ID=your_browserbase_project_id
 Start the backend server:
 
 ```bash
-npm run dev
+npm start
 ```
 
 ### 3. Frontend Setup
@@ -268,7 +268,7 @@ npm install
 Create a `.env` file:
 
 ```env
-VITE_API_BASE_URL=http://localhost:5000
+VITE_API_BASE_URL=http://localhost:8000
 ```
 
 Start the frontend development server:
