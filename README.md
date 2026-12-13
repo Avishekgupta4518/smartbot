@@ -1,4 +1,4 @@
-# 🚀 Autonomous AI Agent Platform
+# 🚀 Autonomous AI Agent Platform(SmartBot)
 
 <p align="center">
   <strong>An AI-powered workspace to create intelligent agents, automate tasks, and execute workflows autonomously.</strong>
@@ -12,7 +12,7 @@
 
 ## 📌 Overview
 
-The **Autonomous AI Agent Platform** is a full-stack application that allows users to create and manage multiple AI agents, assign tasks, and let them execute those tasks autonomously in the background.
+The **SmartBot** is a full-stack application that allows users to create and manage multiple AI agents, assign tasks, and let them execute those tasks autonomously in the background.
 
 Each agent can be configured with custom instructions and enabled tools, allowing it to perform different operations such as web searching, browser automation, API requests, report generation, and image generation.
 
